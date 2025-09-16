@@ -1,0 +1,38 @@
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: center;   /* posisikan di tengah */
+  gap: 40px;                 /* jarak antar menu */
+  margin-top: 20px;          /* jarak dari atas */
+}
+
+/* Style link */
+.nav-link {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;              /* warna teks */
+  text-decoration: none;     /* hilangkan underline */
+  position: relative;        /* buat efek underline custom */
+  transition: 0.3s;
+}
+
+/* Efek hover */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: -5px;
+  background-color: yellow;  /* warna underline */
+  transition: width 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;               /* underline muncul saat hover */
+}
+
+.nav-link:hover {
+  color: yellow;             /* ganti warna pas hover */
+}
